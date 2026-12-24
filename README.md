@@ -3,6 +3,8 @@
   <img src="img/capa-claro.jpg" alt="Kaique Lima, Desenvolvedor Full Stack" width="100%">
 </picture>
 
+**[Conheça meu site](https://portfolio-kaique-sigma.vercel.app/)**
+
 Trabalho na N2 Sistemas, com ERP para pequenos varejos, e faço Ciência da Computação no Uni-FACEF, em Franca, SP. O código do trabalho é privado, então aqui ficam meus projetos e estudos.
 
 **No trabalho:** `Delphi` `SQL Server` `Go` `C#`<br>
@@ -40,7 +42,7 @@ Também estou desenvolvendo:
 ## Para ver o código
 
 - [OdontoSystem](https://github.com/dcomp-unifacef/CC-SI-UCE4-G01-2026-2): sistema para consultório odontológico, feito em grupo com React, Node.js e PostgreSQL.
-- [portfolio](https://github.com/KaiqueFTLima/portfolio): meu site, em HTML, CSS e JavaScript puro, com WebGL.
+- [portfolio](https://github.com/KaiqueFTLima/portfolio): meu site, em HTML, CSS e JavaScript puro, com WebGL. [Abrir o site](https://portfolio-kaique-sigma.vercel.app/).
 - [Estrutura de Dados](https://github.com/KaiqueFTLima/Estrutura-de-Dados): pilha, fila, deque e listas encadeadas em JavaScript.
 
 ## Contato
